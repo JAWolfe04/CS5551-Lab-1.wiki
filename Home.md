@@ -36,30 +36,55 @@
     <tr>
         <td>Bill Yerkes</td>
         <td>wy2n6@mail.umkc.edu</td>
-        <td></td>
+        <td>BillYerkes</td>
         <td>31</td>
     </tr>
 </table>
-<h1 id="Approach">Approach, Input/Output, Screeshots</h1>
+<h1 id="Approach">Approach, Input/Output, Screenshots</h1>
 <h2 id="Github Desktop">Github Desktop</h2>
-<img src="https://i.imgur.com/TWoI3tm.png">
+<img src="https://github.com/JAWolfe04/CS5551-Lab-1/blob/master/Jonathan%20Install%20Proof/Github%20Desktop%20Install.png">
+<p>Github Desktop installation proof from Jonathan Wolfe</p>
+<img src="https://github.com/JAWolfe04/CS5551-Lab-1/blob/master/Bill%20Install%20Proof/Github%20Desktop.png">
+<p>Github Desktop installation proof from Bill Yerkes</p>
 <h2 id="Git Bash">Git Bash</h2>
-<img src="https://i.imgur.com/cRnIMyL.png">
+<img src="https://github.com/JAWolfe04/CS5551-Lab-1/blob/master/Jonathan%20Install%20Proof/GitBash%20Install.png">
+<p>Git Bash installation proof from Jonathan Wolfe</p>
+<img src="https://github.com/JAWolfe04/CS5551-Lab-1/blob/master/Bill%20Install%20Proof/Git%20Bash%20Install.png">
+<p>Git Bash installation proof from Bill Yerkes</p>
 <h2 id="Zenhub">Zenhub</h2>
-<img src="https://i.imgur.com/zZRHcsw.png">
+<img src="https://github.com/JAWolfe04/CS5551-Lab-1/blob/master/Jonathan%20Install%20Proof/Zenhub%20Install.png">
+<p>Zenhub installation proof from Jonathan Wolfe</p>
+<img src="https://github.com/JAWolfe04/CS5551-Lab-1/blob/master/Bill%20Install%20Proof/Zenhub%20Install.png">
+<p>Zenhub installation proof from Bill Yerkes</p>
 <h2 id="Creatly">Creatly</h2>
-<img src="https://i.imgur.com/dH0FzIg.png">
+<img src="https://github.com/JAWolfe04/CS5551-Lab-1/blob/master/Jonathan%20Install%20Proof/Creatly%20Install.png">
+<p>Creatly installation proof from Jonathan Wolfe</p>
+<img src="https://github.com/JAWolfe04/CS5551-Lab-1/blob/master/Bill%20Install%20Proof/Creatly%20Install.png">
+<p>Creatly installation proof from Bill Yerkes</p>
 <h2 id="Web Storm">Web Storm</h2>
-<img src="https://i.imgur.com/Hqn9ZbL.png">
+<img src="https://github.com/JAWolfe04/CS5551-Lab-1/blob/master/Jonathan%20Install%20Proof/WebStorm%20Install.png">
+<p>Web Storm installation proof from Jonathan Wolfe</p>
+<img src="https://github.com/JAWolfe04/CS5551-Lab-1/blob/master/Bill%20Install%20Proof/WebStorm%20Install.png">
+<p>Web Storm installation proof from Bill Yerkes</p>
 <h2 id="Brackets">Brackets</h2>
-<img src="https://i.imgur.com/D5Tj3nl.png">
-<img src="https://i.imgur.com/4pxlRrb.png">
+<img src="https://github.com/JAWolfe04/CS5551-Lab-1/blob/master/Jonathan%20Install%20Proof/Brackets%20Install1.png">
+<img src="https://github.com/JAWolfe04/CS5551-Lab-1/blob/master/Jonathan%20Install%20Proof/Brackets%20Install2.png">
+<p>Brackets installation proof from Jonathan Wolfe including the proof of extensions' installations</p>
+<img src="https://github.com/JAWolfe04/CS5551-Lab-1/blob/master/Bill%20Install%20Proof/Brackets%20Install.png">
+<p>Brackets installation proof from Bill Yerkes</p>
 <h2 id="Node">NodeJS</h2>
-<img src="https://i.imgur.com/mNFFwZy.png">
+<img src="https://github.com/JAWolfe04/CS5551-Lab-1/blob/master/Jonathan%20Install%20Proof/NodeJS%20Install.png">
+<p>NodeJS installation proof from Jonathan Wolfe</p>
+<img src="https://github.com/JAWolfe04/CS5551-Lab-1/blob/master/Bill%20Install%20Proof/NodeJS%20Install.png">
+<p>NodeJS installation proof from Bill Yerkes</p>
 <h2 id="NPM">NPM</h2>
-<img src="https://i.imgur.com/aVSxtDv.png">
+<img src="https://github.com/JAWolfe04/CS5551-Lab-1/blob/master/Jonathan%20Install%20Proof/NodeNPM%20Install.png">
+<p>NPM installation proof from Jonathan Wolfe</p>
 <h2 id="Ionic">Ionic</h2>
-<img src="https://i.imgur.com/jmCZtH6.png">
+<img src="https://github.com/JAWolfe04/CS5551-Lab-1/blob/master/Jonathan%20Install%20Proof/Ionic%20Install.png">
+<p>Ionic installation proof from Jonathan Wolfe</p>
+<img src="https://github.com/JAWolfe04/CS5551-Lab-1/blob/master/Bill%20Install%20Proof/Ionic%20Install.png">
+<p>Ionic installation proof from Bill Yerkes</p>
 <h2 id="Youtube">Youtube Video</h2>
 <h1 id="Conclusion">Conclusion</h1>
 <h1 id="References">References</h1>
