@@ -7,9 +7,9 @@
     <li><a href="#Creatly">Creatly</a></li>
     <li><a href="#Web Storm">Web Storm</a></li>
     <li><a href="#Brackets">Brackets</a></li>
-    <li><a href="#Ionic">Ionic</a></li>
-    <li><a href="#Node">Node</a></li>
+    <li><a href="#Node">NodeJS</a></li>
     <li><a href="#NPM">NPM</a></li>
+    <li><a href="#Ionic">Ionic</a></li>
     <li><a href="#Youtube">Youtube</a></li>
 </ul>
 <h2 id="Lab Team">Lab Team</h2>
@@ -26,10 +26,10 @@
 <h2 id="Brackets">Brackets</h2>
 <img src="https://i.imgur.com/D5Tj3nl.png">
 <img src="https://i.imgur.com/4pxlRrb.png">
-<h2 id="Ionic">Ionic</h2>
-<img src="">
-<h2 id="Node">Node</h2>
-<img src="">
+<h2 id="Node">NodeJS</h2>
+<img src="https://i.imgur.com/mNFFwZy.png">
 <h2 id="NPM">NPM</h2>
-<img src="">
+<img src="https://i.imgur.com/aVSxtDv.png">
+<h2 id="Ionic">Ionic</h2>
+<img src="https://i.imgur.com/jmCZtH6.png">
 <h2 id="Youtube">Youtube</h2>
