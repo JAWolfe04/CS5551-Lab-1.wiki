@@ -16,7 +16,7 @@
         </ul>
     <li><a href="#Conclusion">Conclusion</a></li>
     <li><a href="#References">References</a></li>
-<ul>
+</ul>
 <h1 id="Objective">Objective</h1>
 <p>In this lab, various applications required for the class are installed onto a local laptop and a youtube video demonstrating the installation of these applications is also included.</p>
 <h1 id="Team Details">Team Details</h1>
