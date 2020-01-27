@@ -12,15 +12,24 @@
     <li><a href="#NPM">NPM</a></li>
     <li><a href="#Youtube">Youtube</a></li>
 </ul>
+<h2 id="Lab Team">Lab Team</h2>
 <h2 id="Github Desktop">Github Desktop</h2>
 <img src="https://i.imgur.com/TWoI3tm.png">
 <h2 id="Git Bash">Git Bash</h2>
 <img src="https://i.imgur.com/cRnIMyL.png">
 <h2 id="Zenhub">Zenhub</h2>
+<img src="https://i.imgur.com/zZRHcsw.png">
 <h2 id="Creatly">Creatly</h2>
+<img src="https://i.imgur.com/dH0FzIg.png">
 <h2 id="Web Storm">Web Storm</h2>
+<img src="https://i.imgur.com/Hqn9ZbL.png">
 <h2 id="Brackets">Brackets</h2>
+<img src="https://i.imgur.com/D5Tj3nl.png">
+<img src="https://i.imgur.com/4pxlRrb.png">
 <h2 id="Ionic">Ionic</h2>
+<img src="">
 <h2 id="Node">Node</h2>
+<img src="">
 <h2 id="NPM">NPM</h2>
+<img src="">
 <h2 id="Youtube">Youtube</h2>
