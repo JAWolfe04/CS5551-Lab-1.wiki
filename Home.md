@@ -105,7 +105,9 @@
 <p>Ionic and NPM installation proof from Bill Yerkes</p>
 
 <h2 id="Youtube">Youtube Video</h2>
-<a href="">Youtube video link</a>
+<iframe width="420" height="315"
+src="https://www.youtube.com/embed/vXT6MNblspA">
+</iframe>
 <h1 id="Conclusion">Conclusion</h1>
 <p>This lab includes the installation of several technologies with some having the same functionality. Many of these will likely be used, some may not. Overall, this is a good overview of some of the popular applications used in software engineering.</p>
 <h1 id="References">References</h1>
