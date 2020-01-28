@@ -106,7 +106,10 @@
 
 <h2 id="Youtube">Youtube Video</h2>
 <a href="https://www.youtube.com/watch?v=vXT6MNblspA"><img src="https://img.youtube.com/vi/vXT6MNblspA/0.jpg"></a>
+<p>Video created by Bill Yerkes</p>
+
 <h1 id="Conclusion">Conclusion</h1>
 <p>This lab includes the installation of several technologies with some having the same functionality. Many of these will likely be used, some may not. Overall, this is a good overview of some of the popular applications used in software engineering.</p>
+
 <h1 id="References">References</h1>
 <p>No references were used in this lab.</p>
